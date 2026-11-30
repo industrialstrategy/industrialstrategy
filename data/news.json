@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:39:12.315879Z",
+  "generated_at": "2026-11-30T05:56:22.327139Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,16 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "Notice: Apply for the Heat Network Efficiency Scheme (HNES) Round 14",
+      "summary": "The Heat Network Efficiency Scheme supports performance improvements to existing district heating or communal heating projects.",
+      "link": "https://www.gov.uk/government/publications/heat-network-efficiency-scheme-hnes",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-11-30T00:01:04+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
     {
       "title": "Guidance: Determinations of the UK ETS carbon price",
       "summary": "Determinations made by the UK ETS Authority under article 46 of the Greenhouse Gas Emission Trading Scheme Order 2020.",
@@ -304,16 +314,6 @@
       "title": "International non-domestic energy prices",
       "summary": "DESNZ publishes comparisons of non-domestic energy prices by consumer size against other EU and G7 countries, using data from Eurostat.",
       "link": "https://www.gov.uk/government/statistical-data-sets/international-non-domestic-energy-prices",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:30:22+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Comparisons of international road fuel prices",
-      "summary": "Comparisons of road fuel prices against other EU countries, using data from the European Commission Oil Bulletin.",
-      "link": "https://www.gov.uk/government/statistical-data-sets/comparisons-of-international-road-fuel-prices",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
       "published": "2026-11-26T09:30:22+00:00",
       "matched": [],

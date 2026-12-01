@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:27:36.766058Z",
+  "generated_at": "2026-12-01T14:00:46.421190Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,96 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Summer 2027",
+      "summary": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "link": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-summer-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T13:56:20+00:00",
+      "matched": [
+        "net zero"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Net zero"
+      ]
+    },
+    {
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2027",
+      "summary": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "link": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-winter-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T13:55:53+00:00",
+      "matched": [
+        "net zero"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Net zero"
+      ]
+    },
+    {
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Spring 2027",
+      "summary": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "link": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-spring-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T13:55:14+00:00",
+      "matched": [
+        "net zero"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Net zero"
+      ]
+    },
+    {
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2026",
+      "summary": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "link": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-winter-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T13:54:43+00:00",
+      "matched": [
+        "net zero"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Net zero"
+      ]
+    },
+    {
+      "title": "Notice: UK carbon management innovation challenge",
+      "summary": "Accelerating the development, demonstration and commercialisation of innovative solutions for carbon capture and greenhouse gas removal in the UK.",
+      "link": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T10:36:31+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Innovation"
+      ]
+    },
+    {
+      "title": "Guidance: Consolidated list of strategic military and dual-use items that require export authorisation",
+      "summary": "Assess your goods, software and technology to determine whether or not they are controlled and require a licence to export.",
+      "link": "https://www.gov.uk/government/publications/uk-strategic-export-control-lists-the-consolidated-list-of-strategic-military-and-dual-use-items-that-require-export-authorisation",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-01T10:00:03+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Accredited official statistics: Weekly road fuel prices",
+      "summary": "Road fuel price statistics providing average UK retail 'pump' prices on a weekly basis.",
+      "link": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T09:30:02+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
     {
       "title": "Tens of thousands of clean energy roles for British NEETs",
       "summary": "Government and industry join forces to help young people into work following Milburn Review",
@@ -107,16 +197,6 @@
       "ai_tags": [
         "Trade"
       ]
-    },
-    {
-      "title": "Accredited official statistics: Road fuel prices: 30 November 2026",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-30-november-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-30T14:45:10+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
     },
     {
       "title": "Notice: Green Gas Support Scheme (GGSS): expenditure forecast statements and tariff change notices",
@@ -299,56 +379,6 @@
       "ai_tags": []
     },
     {
-      "title": "Accredited official statistics: Road fuel prices: 22 November 2027",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-22-november-2027",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:59:40+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Road fuel prices: 15 November 2027",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-15-november-2027",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:59:38+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Road fuel prices: 1 November 2027",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-1-november-2027",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:59:36+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Road fuel prices: 8 November 2027",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-8-november-2027",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:59:34+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: Energy Savings Opportunity Scheme (Phase 3): interim evaluation",
-      "summary": "An evaluation into the operation and impact of Phase 3 of the Energy Savings Opportunity Scheme (ESOS).",
-      "link": "https://www.gov.uk/government/publications/energy-savings-opportunity-scheme-phase-3-interim-evaluation",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:30:37+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Research: International buyers and investors study 2024",
       "summary": "Study providing insights on international business decision-makers’ attitudes and perceptions of the UK as a trade and investment partner.",
       "link": "https://www.gov.uk/government/publications/international-buyers-and-investors-study-2024",
@@ -428,16 +458,6 @@
       "link": "https://www.gov.uk/government/publications/dbt-workforce-management-information-october-2026",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-11-23T15:34:51+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Decision: Gangmasters Licensing Appeals results and judgements",
-      "summary": "Appeal results and judgements from the Gangmasters Licensing Appeals.",
-      "link": "https://www.gov.uk/government/publications/gangmasters-licensing-appeals-results-and-judgements",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-20T13:19:09+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []

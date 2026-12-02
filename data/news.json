@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:00:46.421190Z",
+  "generated_at": "2026-12-02T14:50:26.691369Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,106 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "Guidance: Ofgem skills and capability review: terms of reference",
+      "summary": "As part of the government’s Regulation Action Plan we have launched expert-led reviews help regulators improve performance, tackle challenges and support growth.",
+      "link": "https://www.gov.uk/government/publications/ofgem-skills-and-capability-review",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-02T11:37:37+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Oil and gas: offshore environmental legislation",
+      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
+      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-02T11:07:23+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Offshore Energy Strategic Environmental Assessment (SEA): An overview of the SEA process",
+      "summary": "An explanation of the offshore SEA  process, including documentation of the most recent assessment and related consultation.",
+      "link": "https://www.gov.uk/guidance/offshore-energy-strategic-environmental-assessment-sea-an-overview-of-the-sea-process",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-02T09:09:16+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
+      "summary": "Consultation on the Appropriate Assessment (AA) of areas applied for in the 2nd Offshore Carbon Dioxide Storage Licensing Round",
+      "link": "https://www.gov.uk/government/consultations/2nd-offshore-carbon-dioxide-storage-licensing-round-appropriate-assessment",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-02T09:05:40+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Offshore Energy Strategic Environmental Assessment 5 Scoping",
+      "summary": "SEA scoping consultation on the draft plan/programme to enable future offshore energy leasing and licensing",
+      "link": "https://www.gov.uk/government/consultations/offshore-energy-strategic-environmental-assessment-5-scoping",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-02T09:03:02+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Policy paper: Implementing the Plan to Make Work Pay and Employment Rights Act",
+      "summary": "The updated implementation timeline for the government’s Plan to Make Work Pay and the Employment Rights Act 2025.",
+      "link": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-02T08:46:01+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Standards for official statistics published by DESNZ",
+      "summary": "Documents describing the standards we follow to produce official statistics.",
+      "link": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T15:11:55+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Statistics at DESNZ",
+      "summary": "We publish data and statistics on emissions, energy sources, prices and efficiency, fuel poverty, and public attitudes towards energy policy.",
+      "link": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero/about/statistics",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T15:09:24+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guns, knives, swords and other offensive weapons: UK border control",
+      "summary": "This guidance summarises the requirements, controls and sanctions that Border Force applies to firearms and offensive weapons when they are imported into the UK.",
+      "link": "https://www.gov.uk/guidance/import-controls-on-offensive-weapons",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-01T14:51:52+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Import controls",
+      "summary": "How to import goods under national or UN-level import controls. This includes weapons, sanctioned goods, or goods that could be used for torture.",
+      "link": "https://www.gov.uk/guidance/import-controls",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-01T14:27:16+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
     {
       "title": "Official Statistics: DESNZ Public Attitudes Tracker: Summer 2027",
       "summary": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
@@ -104,6 +204,16 @@
       "link": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
       "published": "2026-12-01T09:30:02+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Decision: Oaklands Farm Solar Park: non-material change, Planning Act 2008",
+      "summary": "Decision by the Secretary of State on an application for a non-material change relating to a solar farm plus energy storage with associated infrastructure and connection to the grid.",
+      "link": "https://www.gov.uk/government/publications/oaklands-farm-solar-park-non-material-change-planning-act-2008",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-01T00:00:00+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -209,56 +319,6 @@
       "ai_tags": []
     },
     {
-      "title": "Oil and gas: offshore environmental legislation",
-      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
-      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-30T09:59:27+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: Global Whole Life Carbon Tracker",
-      "summary": "Research on global building emissions, construction materials and evidence for whole life carbon reductions across world regions.",
-      "link": "https://www.gov.uk/government/publications/global-whole-life-carbon-tracker",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-30T09:51:06+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: Metrics to assess overheating risk in UK houses using home energy survey data",
-      "summary": "This research examines whether overheating risk in UK homes can be estimated from Energy Performance Certificate (EPC) data, and the data gaps that limit accuracy.",
-      "link": "https://www.gov.uk/government/publications/metrics-to-assess-overheating-risk-in-uk-houses-using-home-energy-survey-data",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-30T09:48:20+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Notice: Apply for the Heat Network Efficiency Scheme (HNES) Round 14",
-      "summary": "The Heat Network Efficiency Scheme supports performance improvements to existing district heating or communal heating projects.",
-      "link": "https://www.gov.uk/government/publications/heat-network-efficiency-scheme-hnes",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-30T00:01:04+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Determinations of the UK ETS carbon price",
-      "summary": "Determinations made by the UK ETS Authority under article 46 of the Greenhouse Gas Emission Trading Scheme Order 2020.",
-      "link": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-27T17:15:00+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Guidance: Women in Research Charter",
       "summary": "A voluntary commitment to improve outcomes for women across the UK research system, with actions for research funders and research performing organisations.",
       "link": "https://www.gov.uk/government/publications/women-in-research-charter",
@@ -309,22 +369,6 @@
       "ai_tags": []
     },
     {
-      "title": "Notice: Heat Pump Ready Programme: successful projects",
-      "summary": "Projects awarded under Stream 1, Stream 2 and Stream 3 of the Heat Pump Ready Programme, part of the £1 billion Net Zero Innovation Portfolio.",
-      "link": "https://www.gov.uk/government/publications/heat-pump-ready-programme-successful-projects",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T11:08:12+00:00",
-      "matched": [
-        "net zero"
-      ],
-      "ai_summary": "",
-      "ai_tags": [
-        "Heat pumps",
-        "Innovation",
-        "Net zero"
-      ]
-    },
-    {
       "title": "Official Statistics: Trade and investment core statistics book",
       "summary": "A monthly snapshot of the UK’s trade and investment position, summarising trade statistics produced by ONS, HMRC, former DBT and others.",
       "link": "https://www.gov.uk/government/statistics/announcements/trade-and-investment-core-statistics-book--116",
@@ -369,16 +413,6 @@
       "ai_tags": []
     },
     {
-      "title": "Accredited official statistics: Road fuel prices: 29 November 2027",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-29-november-2027",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-11-26T09:59:42+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Research: International buyers and investors study 2024",
       "summary": "Study providing insights on international business decision-makers’ attitudes and perceptions of the UK as a trade and investment partner.",
       "link": "https://www.gov.uk/government/publications/international-buyers-and-investors-study-2024",
@@ -418,46 +452,6 @@
       "link": "https://www.gov.uk/government/publications/designated-standards-machinery",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-11-26T00:01:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Policy paper: Implementing the Plan to Make Work Pay and Employment Rights Act",
-      "summary": "The updated implementation timeline for the government’s Plan to Make Work Pay and the Employment Rights Act 2025.",
-      "link": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-25T15:24:04+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Promotional material: Employment Rights Act 2025: factsheets",
-      "summary": "Further details on the measures included within the Employment Rights Act 2025.",
-      "link": "https://www.gov.uk/government/publications/employment-rights-bill-factsheets",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-25T14:19:06+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Designated standards",
-      "summary": "Lists of standards that businesses can use to show their products, services or processes comply with essential requirements of legislation.",
-      "link": "https://www.gov.uk/guidance/designated-standards",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-25T00:30:04+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DBT: workforce management information October 2026",
-      "summary": "Reports on departmental staff numbers and costs.",
-      "link": "https://www.gov.uk/government/publications/dbt-workforce-management-information-october-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-23T15:34:51+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []

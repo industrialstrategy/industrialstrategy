@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:58:13.739003Z",
+  "generated_at": "2026-12-07T18:50:40.427878Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,110 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "Accredited official statistics: Road fuel prices: 7 December 2026",
+      "summary": "Weekly prices of unleaded petrol and diesel.",
+      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-7-december-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-07T15:21:12+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Official Statistics: Heat pump deployment statistics: September 2026",
+      "summary": "Quarterly statistical release on the number of heat pumps installed in the United Kingdom.",
+      "link": "https://www.gov.uk/government/statistics/announcements/heat-pump-deployment-statistics-september-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-07T14:54:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Heat pumps"
+      ]
+    },
+    {
+      "title": "Policy paper: Interministerial Group for Net Zero, Energy and Climate Change Communiqué: 26 November 2026",
+      "summary": "A summary of the meeting held by the Interministerial Group for Net Zero, Energy and Climate Change.",
+      "link": "https://www.gov.uk/government/publications/interministerial-group-for-net-zero-energy-and-climate-change-communique-26-november-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-07T13:10:19+00:00",
+      "matched": [
+        "net zero"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Net zero"
+      ]
+    },
+    {
+      "title": "Policy paper: Contracts for Difference and Capacity Market scheme update 2026",
+      "summary": "Annual update to Parliament on the progress made by government on the policy mechanisms implemented under the Electricity Market Reform programme.",
+      "link": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-07T12:36:56+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Policy paper: Industrial Strategy Jobs Plans",
+      "summary": "Plans to ensure sectors have the skilled workforce they need for future growth, working with industry and wider partners, and delivering opportunities across the country.",
+      "link": "https://www.gov.uk/government/publications/industrial-strategy-jobs-plans",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-07T11:31:52+00:00",
+      "matched": [
+        "industrial strategy"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Industrial strategy"
+      ]
+    },
+    {
+      "title": "Transparency data: Warm Homes Plan Workforce Taskforce: terms of reference",
+      "summary": "This taskforce facilitates the transition, creation and growth of a diverse, skilled and resilient workforce, for both existing and new workers in the Warm Homes sectors.",
+      "link": "https://www.gov.uk/government/publications/warm-homes-plan-workforce-taskforce-terms-of-reference",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-07T11:23:34+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Oil and gas: offshore environmental legislation",
+      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
+      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-07T11:04:54+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "UK-Switzerland Mutual Recognition Agreement",
+      "summary": "The UK-Switzerland Mutual Recognition Agreement (MRA) reduces non-tariff trade barriers related to conformity assessment in 8 sectors.",
+      "link": "https://www.gov.uk/guidance/uk-switzerland-mutual-recognition-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-07T11:00:02+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Switzerland",
+      "summary": "How you import from and export to Switzerland.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-switzerland-trade-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-07T11:00:01+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
     {
       "title": "Make Work Pay: modernising the Agency Work Regulatory Framework",
       "summary": "We are seeking views on proposals to improve the framework which governs the temporary labour market to better protect workers while minimising business burdens.",
@@ -195,36 +299,6 @@
       ]
     },
     {
-      "title": "Notice: Mandatory community benefit funds for generation: Working paper and government response",
-      "summary": "Our approach to mandatory community benefits for low carbon energy infrastructure, including the working paper and government response.",
-      "link": "https://www.gov.uk/government/publications/community-benefits-and-shared-ownership-for-low-carbon-energy-infrastructure",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T09:00:03+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Energy Secretary to protect Britain from “broken” energy system",
-      "summary": "Energy Secretary opens the Second Reading of the Energy Independence Bill.",
-      "link": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-02T22:30:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Official Statistics: Non-domestic National Energy Efficiency Data Framework (ND-NEED), 2026",
-      "summary": "Statistics on the metered energy consumption of non-domestic buildings in England and Wales, for the years 2012 to 2024.",
-      "link": "https://www.gov.uk/government/statistics/non-domestic-national-energy-efficiency-data-framework-nd-need-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-02T16:42:03+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Guns, knives, swords and other offensive weapons: UK border control",
       "summary": "This guidance summarises the requirements, controls and sanctions that Border Force applies to firearms and offensive weapons when they are imported into the UK.",
       "link": "https://www.gov.uk/guidance/import-controls-on-offensive-weapons",
@@ -240,36 +314,6 @@
       "link": "https://www.gov.uk/government/publications/ofgem-skills-and-capability-review",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-12-02T11:37:37+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Oil and gas: offshore environmental legislation",
-      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
-      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-02T11:07:23+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Offshore Energy Strategic Environmental Assessment (SEA): An overview of the SEA process",
-      "summary": "An explanation of the offshore SEA  process, including documentation of the most recent assessment and related consultation.",
-      "link": "https://www.gov.uk/guidance/offshore-energy-strategic-environmental-assessment-sea-an-overview-of-the-sea-process",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-02T09:09:16+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
-      "summary": "Consultation on the Appropriate Assessment (AA) of areas applied for in the 2nd Offshore Carbon Dioxide Storage Licensing Round",
-      "link": "https://www.gov.uk/government/consultations/2nd-offshore-carbon-dioxide-storage-licensing-round-appropriate-assessment",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-02T09:05:40+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -398,38 +442,6 @@
       "link": "https://www.gov.uk/government/statistics/announcements/uk-trade-in-numbers--64",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-11-26T10:04:34+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Transparency data: DBT: spending over £500, September 2026",
-      "summary": "Spending by electronic purchasing card solution (ePCS), over £500.",
-      "link": "https://www.gov.uk/government/publications/dbt-spending-over-500-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-26T10:00:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DBT: spending over £25,000, October 2026",
-      "summary": "Reports on departmental spending over £25,000.",
-      "link": "https://www.gov.uk/government/publications/dbt-spending-over-25000-october-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-26T10:00:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: International buyers and investors study 2024",
-      "summary": "Study providing insights on international business decision-makers’ attitudes and perceptions of the UK as a trade and investment partner.",
-      "link": "https://www.gov.uk/government/publications/international-buyers-and-investors-study-2024",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-26T09:30:07+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [

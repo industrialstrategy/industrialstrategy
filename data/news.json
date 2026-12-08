@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:50:40.427878Z",
+  "generated_at": "2026-12-08T09:39:40.414418Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -19,11 +19,21 @@
   "count": 40,
   "items": [
     {
-      "title": "Accredited official statistics: Road fuel prices: 7 December 2026",
-      "summary": "Weekly prices of unleaded petrol and diesel.",
-      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-7-december-2026",
+      "title": "Accredited official statistics: Weekly road fuel prices",
+      "summary": "Road fuel price statistics providing average UK retail 'pump' prices on a weekly basis.",
+      "link": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-07T15:21:12+00:00",
+      "published": "2026-12-08T09:30:08+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: UK ETS: Activity level report template",
+      "summary": "For operators to use to submit activity level reports to their regulator.",
+      "link": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-08T09:15:06+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -285,18 +295,6 @@
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
-    },
-    {
-      "title": "Notice: UK Advanced Nuclear Pipeline: projects",
-      "summary": "Projects that have entered the UK Advanced Nuclear Pipeline.",
-      "link": "https://www.gov.uk/government/publications/uk-advanced-nuclear-pipeline-projects",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T09:00:03+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Nuclear"
-      ]
     },
     {
       "title": "Guns, knives, swords and other offensive weapons: UK border control",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:17:18.244553Z",
+  "generated_at": "2026-12-10T21:54:34.680753Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,100 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "Guidance: Taking part in the UK Emissions Trading Scheme markets",
+      "summary": "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market.",
+      "link": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T17:15:00+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Official Statistics: Trade and investment factsheets: latest update",
+      "summary": "The most up to date snapshot of the UK's trade and investment positions with trading partners overseas.",
+      "link": "https://www.gov.uk/government/statistics/announcements/trade-and-investment-factsheets-latest-update--5",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-10T14:44:26+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Policy paper: Energy Resilience Strategy",
+      "summary": "The government’s long-term plan to anticipate, prevent and recover from disruptions, building a more resilient energy system.",
+      "link": "https://www.gov.uk/government/publications/energy-resilience-strategy",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T12:00:00+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Policy paper: DESNZ monitoring and evaluation framework",
+      "summary": "The framework sets out the department's approach to robust and proportionate monitoring and evaluation that informs strategic decisions and delivery.",
+      "link": "https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T10:14:25+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Horizon Convictions Redress Scheme (HCRS): legal cost framework",
+      "summary": "This framework sets out the legal costs we will cover for those applying for financial redress under the Horizon Convictions Redress Scheme (HCRS).",
+      "link": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-legal-cost-framework",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-10T10:03:56+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Notice: Smart Secure Electricity Systems: proposed class exemptions from the requirement to hold a load control licence",
+      "summary": "We’re seeking views on proposed class exemptions from the requirement to hold a load control licence in respect of a new load control licensing framework being introduced as part of the SSES programme under the Electricity Act 1989.",
+      "link": "https://www.gov.uk/government/publications/smart-secure-electricity-systems-proposed-class-exemptions-from-the-requirement-to-hold-a-load-control-licence",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T09:30:14+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Notice: SSES notice of proposed class exemptions from the requirement to hold a load control licence: government response",
+      "summary": "Summary of the government’s responses and decisions to the statutory notice on proposed class exemptions from the requirement to hold a load control licence.",
+      "link": "https://www.gov.uk/government/publications/sses-notice-of-proposed-class-exemptions-from-the-requirement-to-hold-a-load-control-licence-government-response",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T09:30:09+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Official Statistics: Heat pump deployment statistics: September 2026",
+      "summary": "Quarterly statistical release on the number of heat pumps installed in the United Kingdom.",
+      "link": "https://www.gov.uk/government/statistics/heat-pump-deployment-statistics-september-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T09:30:09+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Heat pumps"
+      ]
+    },
+    {
+      "title": "Accredited official statistics: Energy Trends: UK renewables",
+      "summary": "Data on the UK’s renewables sector, including capacity, electricity generation and liquid biofuels consumption.",
+      "link": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-10T09:30:08+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
     {
       "title": "Corporate report: Statutory security of supply report: 2026",
       "summary": "Annual report to Parliament on the supply of electricity, gas and oil to meet the demands of consumers in Great Britain.",
@@ -54,16 +148,6 @@
       "link": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
       "published": "2026-12-09T12:24:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Renewables obligation: certificates and generation - August 2026",
-      "summary": "Monthly data on the number of certificates issued for generation under the Renewables Obligation.",
-      "link": "https://www.gov.uk/government/statistics/announcements/renewables-obligation-certificates-and-generation-august-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-09T12:22:21+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -171,18 +255,6 @@
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
-    },
-    {
-      "title": "Official Statistics: Heat pump deployment statistics: September 2026",
-      "summary": "Quarterly statistical release on the number of heat pumps installed in the United Kingdom.",
-      "link": "https://www.gov.uk/government/statistics/announcements/heat-pump-deployment-statistics-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-07T14:54:11+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Heat pumps"
-      ]
     },
     {
       "title": "Policy paper: Interministerial Group for Net Zero, Energy and Climate Change Communiqué: 26 November 2026",
@@ -303,56 +375,6 @@
       "ai_tags": []
     },
     {
-      "title": "Transparency data: DESNZ: spending over £500, September 2025",
-      "summary": "Spending by electronic purchasing card solution (ePCS) over £500.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-500-september-2025",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T16:03:25+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £500, January 2025",
-      "summary": "Spending by electronic purchasing card solution (ePCS) over £500.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-500-january-2025",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T16:03:05+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £500, October 2024",
-      "summary": "Spending by electronic purchasing card solution (ePCS) over £500.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-500-october-2024",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T16:02:37+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £500, August 2024",
-      "summary": "Spending by electronic purchasing card solution (ePCS) over £500.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-500-august-2024",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T16:02:04+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £500, June 2024",
-      "summary": "Spending by electronic purchasing card solution (ePCS) over £500.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-500-june-2024",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T15:59:28+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Decision: UK-Andean countries committee documents",
       "summary": "Decisions, documents and meeting minutes from UK-Andean countries committees.",
       "link": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
@@ -425,28 +447,6 @@
       "ai_tags": [
         "Trade"
       ]
-    },
-    {
-      "title": "Research: Impact of export promotion on firm outcomes: updated evaluation",
-      "summary": "Estimates on how DBT export support affected supported businesses and how impacts varied by firm size, sector, and the type and frequency of support received.",
-      "link": "https://www.gov.uk/government/publications/impact-of-export-promotion-on-firm-outcomes-updated-evaluation",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-30T16:58:01+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Guidance: Women in Research Charter",
-      "summary": "A voluntary commitment to improve outcomes for women across the UK research system, with actions for research funders and research performing organisations.",
-      "link": "https://www.gov.uk/government/publications/women-in-research-charter",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-27T15:13:05+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
     }
   ]
 }

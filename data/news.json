@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:54:34.680753Z",
+  "generated_at": "2026-12-11T13:28:52.773580Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,40 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "Appealing a civil monetary penalty for a breach of trade sanctions",
+      "summary": "How to request a review and how to appeal to the Upper Tribunal.",
+      "link": "https://www.gov.uk/guidance/appealing-a-civil-monetary-penalty-for-a-breach-of-trade-sanctions",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-11T12:27:29+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "UK strategic export controls",
+      "summary": "The UK's regulatory framework for strategic export controls and the circumstances where you might need an export licence.",
+      "link": "https://www.gov.uk/guidance/uk-strategic-export-controls",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-11T11:28:30+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Notice: Energy codes: Retail Energy Code final designation",
+      "summary": "The Secretary of State has designated the Retail Energy Code (REC).",
+      "link": "https://www.gov.uk/government/publications/energy-codes-retail-energy-code-final-designation",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-11T09:00:07+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
     {
       "title": "Guidance: Taking part in the UK Emissions Trading Scheme markets",
       "summary": "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market.",
@@ -365,16 +399,6 @@
       "ai_tags": []
     },
     {
-      "title": "Transparency data: DESNZ: spending over £500, June 2025",
-      "summary": "Spending by electronic purchasing card solution (ePCS) over £500.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-500-june-2025",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-03T16:03:45+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Decision: UK-Andean countries committee documents",
       "summary": "Decisions, documents and meeting minutes from UK-Andean countries committees.",
       "link": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
@@ -423,30 +447,6 @@
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
-    },
-    {
-      "title": "Guidance: Consolidated list of strategic military and dual-use items that require export authorisation",
-      "summary": "Assess your goods, software and technology to determine whether or not they are controlled and require a licence to export.",
-      "link": "https://www.gov.uk/government/publications/uk-strategic-export-control-lists-the-consolidated-list-of-strategic-military-and-dual-use-items-that-require-export-authorisation",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-01T10:00:03+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Research: The impact of export promotion activities on firm outcomes",
-      "summary": "The Department for Business and Trade (DBT) commissioned Frontier Economics to assess the economic impact of DBT’s export promotion activities.",
-      "link": "https://www.gov.uk/government/publications/the-impact-of-export-promotion-activities-on-firm-outcomes",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-11-30T16:58:50+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
     }
   ]
 }

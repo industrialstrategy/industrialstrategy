@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:50:46.560797Z",
+  "generated_at": "2026-12-14T12:13:25.040289Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -18,6 +18,16 @@
   ],
   "count": 40,
   "items": [
+    {
+      "title": "The Fair Work Agency licensing standards for gangmasters",
+      "summary": "The Fair Work Agency licensing standards for gangmasters are the conditions labour providers need to meet to get or renew a gangmaster's licence.",
+      "link": "https://www.gov.uk/guidance/the-fair-work-agency-licensing-standards-for-gangmasters",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-14T09:57:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
     {
       "title": "Appealing a civil monetary penalty for a breach of trade sanctions",
       "summary": "How to request a review and how to appeal to the Upper Tribunal.",
@@ -434,16 +444,6 @@
       "link": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-12-02T08:46:01+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Import controls",
-      "summary": "How to import goods under national or UN-level import controls. This includes weapons, sanctioned goods, or goods that could be used for torture.",
-      "link": "https://www.gov.uk/guidance/import-controls",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-01T14:27:16+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []

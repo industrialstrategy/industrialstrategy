@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:20:32.493810Z",
+  "generated_at": "2026-12-16T20:43:59.834771Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -19,11 +19,381 @@
   "count": 40,
   "items": [
     {
-      "title": "Guidance: UK-China Intellectual Property newsletter",
-      "summary": "At the end of every month we publish a newsletter covering recent intellectual property (IP) developments in China.",
-      "link": "https://www.gov.uk/government/publications/china-ip-newsletter",
+      "title": "Home Energy Model: Energy Performance Certificates",
+      "summary": "We're seeking views on how the Home Energy Model (HEM) will be used to carry out Energy Performance Certificate (EPC) assessments, which will use new metrics to evaluate a dwelling’s energy performance.",
+      "link": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T16:40:07+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Corporate report: Committee on Climate Change 2026 progress report: government response",
+      "summary": "Government response to the Climate Change Committee’s (CCC) 2026 assessment of the UK’s progress in reducing emissions.",
+      "link": "https://www.gov.uk/government/publications/committee-on-climate-change-2026-progress-report-government-response",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T16:38:13+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Heat networks regulation: technical standards",
+      "summary": "We are introducing regulatory technical requirements and a Heat Network Technical Assurance Scheme (HNTAS) to help heat network operators demonstrate compliance.",
+      "link": "https://www.gov.uk/government/publications/heat-networks-regulation-technical-standards",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T16:28:14+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Reforms to the Energy Performance of Buildings regime",
+      "summary": "Consultation on changes to Energy Performance Certificates (EPCs), Display Energy Certificates (DECs), and air conditioning inspection reports (ACIRs).",
+      "link": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T16:00:01+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Notice: Heat Network Technical Assurance Scheme (HNTAS): technical feedback process (closed)",
+      "summary": "The process to seek feedback on the contents of the draft HNTAS Code documents, the Heat Network Technical Standard (TS1) and the Metering and Monitoring Standard (MMS) has now closed.",
+      "link": "https://www.gov.uk/government/publications/heat-network-technical-assurance-scheme-hntas-technical-feedback-process",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T16:00:01+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Heat network technical standards",
+      "summary": "We're seeking views on introducing technical standards regulations to the heat network sector.",
+      "link": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T16:00:01+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Research: Export client reported impact survey questionnaires",
+      "summary": "Questionnaires for the export client reported impact survey.",
+      "link": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-questionnaires",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T02:55:39+00:00",
+      "published": "2026-12-16T15:59:39+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Research: Export client reported impact survey technical reports",
+      "summary": "Technical reports for the export client reported impact survey.",
+      "link": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-technical-reports",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:59:36+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Research: Export client reported impact survey",
+      "summary": "Annual results from the export client reported impact survey.",
+      "link": "https://www.gov.uk/government/publications/export-client-reported-impact-survey",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:59:34+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Information you must provide in response to a trade sanctions information request",
+      "summary": "If the Office of Trade Sanctions Implementation (OTSI) asks you for information, you must provide it. If not, you may be committing an offence.",
+      "link": "https://www.gov.uk/guidance/information-you-must-provide-in-response-to-a-trade-sanctions-information-request",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:43:54+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Aid funded business",
+      "summary": "Guidance for UK companies on winning business from international aid and development projects.",
+      "link": "https://www.gov.uk/guidance/aid-funded-business",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:41:18+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Crown exemption for controlled military list equipment and technology owned by the UK MOD",
+      "summary": "Exemptions from export and trade control licences for controlled military goods owned by the Crown.",
+      "link": "https://www.gov.uk/guidance/crown-immunity-of-controlled-military-and-dual-use-items",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:33:25+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Access international market export support",
+      "summary": "Find out if your business is eligible for tailored in-market support from the Department for Business and Trade.",
+      "link": "https://www.gov.uk/guidance/access-international-market-export-support",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:31:07+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Form: UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
+      "summary": "How to apply for compensation for the indirect costs of the UK Emissions Trading Scheme (UK ETS) and the Carbon Price Support (CPS) mechanism.",
+      "link": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:27:46+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Form: UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
+      "summary": "How to apply for compensation for the indirect costs of the UK Emissions Trading Scheme (UK ETS) and the Carbon Price Support (CPS) mechanism.",
+      "link": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T15:27:46+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Fuel Poverty in England 2027",
+      "summary": "Annual fuel poverty statistics including report, tables, trends and factsheet with new data for 2026.",
+      "link": "https://www.gov.uk/government/statistics/announcements/fuel-poverty-in-england-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T15:04:58+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Transparency data: DBT: workforce management information November 2026",
+      "summary": "Reports on departmental staff numbers and costs.",
+      "link": "https://www.gov.uk/government/publications/dbt-workforce-management-information-november-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T15:00:56+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
+      "summary": "Households across the country will receive a letter from the Chancellor with guidance on how to receive their Household Energy Payment.",
+      "link": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T14:43:09+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Energy prices: July to September 2026",
+      "summary": "Energy prices to domestic and industrial consumers for all the major fuels, with international comparisons, for the third calendar quarter of 2026.\n\nThis release will include a provisional estimate of 2026 calendar year domestic bills.",
+      "link": "https://www.gov.uk/government/statistics/announcements/energy-prices-july-to-september-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T14:00:50+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Solar PV deployment: November 2026",
+      "summary": "Monthly deployment of solar photovoltaic capacity in the United Kingdom.",
+      "link": "https://www.gov.uk/government/statistics/announcements/solar-pv-deployment-november-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T13:46:12+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Energy trends: July to September 2026",
+      "summary": "Energy production, consumption and trade of total energy, coal, oil, gas, electricity and renewables during the third calendar quarter of 2026.",
+      "link": "https://www.gov.uk/government/statistics/announcements/energy-trends-july-to-september-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T13:45:31+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Accredited official statistics: Energy trends and prices: October - December 2026",
+      "summary": "Monthly production, trade, electricity generation and consumption of coal, electricity, gas, oil and total energy; retail price and EU comparative price data, and petrol & diesel price data.",
+      "link": "https://www.gov.uk/government/statistics/announcements/energy-trends-and-prices-october-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T13:43:31+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "The UK’s National Quality Infrastructure",
+      "summary": "Information on the core components of the UK’s NQI, its four main institutions, and its role in the UK economy.",
+      "link": "https://www.gov.uk/guidance/the-uks-national-quality-infrastructure",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:35:06+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Correspondence: Oil and gas: OPRED communications, 2026",
+      "summary": "OPRED communications issued to stakeholders in 2026.",
+      "link": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T13:34:07+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Office of Rail and Road (ORR): independent reviewer and terms of reference",
+      "summary": "Details on the independent review of the Office of Rail and Road, led by Dr Richard Judge, under the Regulator Performance Independent Review Programme.",
+      "link": "https://www.gov.uk/guidance/office-of-rail-and-road-orr-independent-reviewer-and-terms-of-reference",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:30:21+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Main differences between the Dispute Resolution Process (DRP) and HSS Appeals process",
+      "summary": "Information to help postmasters and their legal representatives decide whether to transfer from the Dispute Resolution Process (DRP) to the Horizon Shortfall Scheme Appeals (HSSA) process.",
+      "link": "https://www.gov.uk/guidance/main-differences-between-the-dispute-resolution-process-drp-and-hss-appeals-process",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:27:36+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Accessibility statement for BIST statistics",
+      "summary": "Accessibility information about statistical publications produced by the Department for Business, Innovation, Science and Trade (BIST).",
+      "link": "https://www.gov.uk/government/publications/accessibility-statement-for-dbt-statistics",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:27:26+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Innovation",
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: National accreditation logo and symbols: conditions for use",
+      "summary": "Sets out the conditions for the use of the UKAS (the UK national accreditation body) logo and accreditation symbols.",
+      "link": "https://www.gov.uk/government/publications/national-accreditation-logo-and-symbols-conditions-for-use",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:27:14+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Form: Horizon Shortfall Scheme Appeals (HSSA): registration form",
+      "summary": "Registration form postmasters’ representatives must complete to begin the Horizon Shortfall Scheme Appeals (HSSA) process.",
+      "link": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-registration-form",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:19:25+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Business Recovery Grant: irregular payments guidance for local authorities",
+      "summary": "Business Recovery Grants (BRGs) provide support to aid the recovery of SMEs in areas that meet the eligibility criteria for individual BRG schemes.",
+      "link": "https://www.gov.uk/government/publications/business-recovery-grant-irregular-payments-guidance-for-local-authorities",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:13:38+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Trade barriers: what you need to know",
+      "summary": "Find out what trade barriers are and how they may affect you when exporting goods or services.",
+      "link": "https://www.gov.uk/guidance/report-a-trade-barrier",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T13:00:48+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Make a freedom of information (FOI) request to BIST",
+      "summary": "How to make a freedom of information (FOI) request to the Department for Business, Innovation, Science and Trade (BIST).",
+      "link": "https://www.gov.uk/guidance/make-a-freedom-of-information-foi-request-to-bist",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T12:51:13+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Innovation",
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: BIST Audit and Risk Assurance Committee: terms of reference",
+      "summary": "The committee provides independent advice to the Department for Business, Innovation, Science and Trade's (BIST) Departmental Board and Accounting Officer.",
+      "link": "https://www.gov.uk/government/publications/bist-audit-and-risk-assurance-committee-terms-of-reference",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T12:48:34+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Innovation",
+        "Trade"
+      ]
+    },
+    {
+      "title": "Transparency data: Department for Business, Innovation, Science and Trade information asset register",
+      "summary": "This information asset register provides a summary of information assets held by the Department for Business, Innovation, Science and Trade (BIST) in the UK.",
+      "link": "https://www.gov.uk/government/publications/department-for-business-and-trade-information-asset-register",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-16T12:47:30+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Innovation",
+        "Trade"
+      ]
+    },
+    {
+      "title": "Digitalisation coordination function",
+      "summary": "We're seeking views on the role and implementation of the digitalisation coordination function.",
+      "link": "https://www.gov.uk/government/consultations/digitalisation-coordination-function",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-16T09:02:38+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -79,378 +449,6 @@
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: senior officials’ business expenses and hospitality, July to September 2026",
-      "summary": "Data on senior officials’ (SCS2+) business expenses, hospitality, and meetings with external individuals and organisations.",
-      "link": "https://www.gov.uk/government/publications/desnz-senior-officials-business-expenses-and-hospitality-july-to-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:00:11+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £25,000, June 2026",
-      "summary": "Reports on departmental spending over £25,000.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-25000-june-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:00:08+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DBT gender pay gap report and data 2026",
-      "summary": "DBT has prepared this report as part of the legal requirement  to publish their gender pay gap on an annual basis.",
-      "link": "https://www.gov.uk/government/publications/dbt-gender-pay-gap-report-and-data-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T16:00:07+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £25,000, April 2026",
-      "summary": "Reports on departmental spending over £25,000.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-25000-april-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:00:07+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: spending over £25,000, May 2026",
-      "summary": "Reports on departmental spending over £25,000.",
-      "link": "https://www.gov.uk/government/publications/desnz-spending-over-25000-may-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:00:07+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Official Statistics: UK trade in numbers",
-      "summary": "A snapshot of the UK’s latest trade and investment position, summarising statistics produced by ONS, DBT, and UNCTAD",
-      "link": "https://www.gov.uk/government/statistics/announcements/uk-trade-in-numbers--63",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T14:40:47+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Oil and gas: offshore environmental legislation",
-      "summary": "Environmental regulations and guidance on offshore oil and gas exploration and production offshore gas unloading and storage and offshore carbon dioxide storage activities",
-      "link": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T14:08:41+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Horizon Convictions Redress Scheme (HCRS): applying for financial redress",
-      "summary": "Follow these steps to register for the Horizon Convictions Redress Scheme (HCRS) and apply for your financial redress.",
-      "link": "https://www.gov.uk/guidance/horizon-convictions-redress-scheme-hcrs-applying-for-financial-redress",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T13:30:32+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Official Statistics: Trade and investment core statistics book",
-      "summary": "A monthly snapshot of the UK’s trade and investment position, summarising trade statistics produced by ONS, HMRC, DBT and others.",
-      "link": "https://www.gov.uk/government/statistics/announcements/trade-and-investment-core-statistics-book--115",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T13:18:12+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Decision: Dean Moor Solar Farm: Correction of errors, Planning Act 2008",
-      "summary": "Decision by the Secretary of State to make corrections to the Dean Moor Solar Farm Development Consent Order.",
-      "link": "https://www.gov.uk/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T12:41:27+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: Post Office Capture financial redress data for 2026",
-      "summary": "Data for 2026 on redress for postmasters impacted by the Post Office Capture software.",
-      "link": "https://www.gov.uk/government/publications/post-office-capture-financial-redress-data-for-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T11:43:23+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: Post Office Horizon financial redress and legal costs data for 2026",
-      "summary": "Data for 2026 on redress for postmasters impacted by the Post Office Horizon scandal.",
-      "link": "https://www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T11:42:59+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Government sets out new clear vision for UK's hydrogen industry",
-      "summary": "The new, clear vision for the UK's hydrogen industry is aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
-      "link": "https://www.gov.uk/government/news/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T11:14:48+00:00",
-      "matched": [
-        "hydrogen"
-      ],
-      "ai_summary": "",
-      "ai_tags": [
-        "Hydrogen"
-      ]
-    },
-    {
-      "title": "Policy paper: Hydrogen policy update: December 2026",
-      "summary": "The government's near-term view for hydrogen, setting out priority end uses.",
-      "link": "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T10:32:47+00:00",
-      "matched": [
-        "hydrogen"
-      ],
-      "ai_summary": "",
-      "ai_tags": [
-        "Hydrogen"
-      ]
-    },
-    {
-      "title": "Hydrogen Allocation Round 3: market engagement",
-      "summary": "We're seeking views on our proposed approach to a potential third Hydrogen Allocation Round (HAR3) to support new low carbon hydrogen production projects.",
-      "link": "https://www.gov.uk/government/consultations/hydrogen-allocation-round-3-market-engagement",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T10:25:00+00:00",
-      "matched": [
-        "hydrogen"
-      ],
-      "ai_summary": "",
-      "ai_tags": [
-        "Hydrogen"
-      ]
-    },
-    {
-      "title": "Guidance: BIST standards for official statistics",
-      "summary": "Department for Business, Innovation, Science and Trade's (BIST) statistical work programme and corporate standards for producing official statistics.",
-      "link": "https://www.gov.uk/government/publications/dbt-standards-for-official-statistics",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T10:03:46+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Innovation",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Report a vulnerability on a BIST system",
-      "summary": "Guidance on how to report a security vulnerability on any Department for Business, Innovation, Science and Trade (BIST) IT service or system.",
-      "link": "https://www.gov.uk/guidance/report-a-vulnerability-on-a-dbt-system",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T10:02:00+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Innovation",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Accredited official statistics: Weekly road fuel prices",
-      "summary": "Road fuel price statistics providing average UK retail 'pump' prices on a weekly basis.",
-      "link": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T09:30:06+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: DESNZ Public Attitudes Tracker: technical report, Winter 2025 to Summer 2026",
-      "summary": "A technical report to accompany the Winter 2025, Spring 2026, and Summer 2026 waves of the DESNZ Public Attitudes Tracker.",
-      "link": "https://www.gov.uk/government/publications/desnz-public-attitudes-tracker-technical-report-winter-2025-to-summer-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T09:30:04+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: Help to Grow: Management course enrolments and participant completions",
-      "summary": "Statistics on the uptake of the Help to Grow: Management programme, course enrolments and participant completions.",
-      "link": "https://www.gov.uk/government/publications/help-to-grow-management-course-enrolments-and-participant-completions",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T09:30:03+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: Export Wins globally: 2026-27 financial year confirmed results",
-      "summary": "UK export deals, contracts, sales, or agreements resulting from export promotion support provided by former DBT, and confirmed in the 2026-27 financial year.",
-      "link": "https://www.gov.uk/government/publications/export-wins-globally-2026-27-financial-year-confirmed-results",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-15T09:30:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Policy paper: Backing your business: Small Business Plan one year on",
-      "summary": "An update on how the Small Business Plan has supported small and medium-sized businesses to start, scale and grow over the past year.",
-      "link": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-14T16:23:04+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Thousands to receive confirmation of £150 Warm Home Discount",
-      "summary": "Around six million households will receive the Warm Home Discount this winter as the final batch of letters land on doormats this week",
-      "link": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-14T12:17:53+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "The Fair Work Agency licensing standards for gangmasters",
-      "summary": "The Fair Work Agency licensing standards for gangmasters are the conditions labour providers need to meet to get or renew a gangmaster's licence.",
-      "link": "https://www.gov.uk/guidance/the-fair-work-agency-licensing-standards-for-gangmasters",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-14T09:57:11+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Appealing a civil monetary penalty for a breach of trade sanctions",
-      "summary": "How to request a review and how to appeal to the Upper Tribunal.",
-      "link": "https://www.gov.uk/guidance/appealing-a-civil-monetary-penalty-for-a-breach-of-trade-sanctions",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-11T12:27:29+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "UK strategic export controls",
-      "summary": "The UK's regulatory framework for strategic export controls and the circumstances where you might need an export licence.",
-      "link": "https://www.gov.uk/guidance/uk-strategic-export-controls",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-11T11:28:30+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Notice: Energy codes: Retail Energy Code final designation",
-      "summary": "The Secretary of State has designated the Retail Energy Code (REC).",
-      "link": "https://www.gov.uk/government/publications/energy-codes-retail-energy-code-final-designation",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-11T09:00:07+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Taking part in the UK Emissions Trading Scheme markets",
-      "summary": "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market.",
-      "link": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-10T17:15:00+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Official Statistics: Trade and investment factsheets: latest update",
-      "summary": "The most up to date snapshot of the UK's trade and investment positions with trading partners overseas.",
-      "link": "https://www.gov.uk/government/statistics/announcements/trade-and-investment-factsheets-latest-update--5",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-10T14:44:26+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Policy paper: Energy Resilience Strategy",
-      "summary": "The government’s long-term plan to anticipate, prevent and recover from disruptions, building a more resilient energy system.",
-      "link": "https://www.gov.uk/government/publications/energy-resilience-strategy",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-10T12:00:00+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Horizon Convictions Redress Scheme (HCRS): legal cost framework",
-      "summary": "This framework sets out the legal costs we will cover for those applying for financial redress under the Horizon Convictions Redress Scheme (HCRS).",
-      "link": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-legal-cost-framework",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-10T10:03:56+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Whistleblowing: list of prescribed people and bodies",
-      "summary": "List of prescribed people and bodies you can report malpractice to, other than your employer.",
-      "link": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-09T14:57:51+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Horizon Convictions Redress Scheme (HCRS): Independent Panel terms of reference",
-      "summary": "The panel is an independent decision-making body that facilitates the resolution of disputes on the amount of financial redress payable to HCRS applicants.",
-      "link": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-independent-panel-terms-of-reference",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-09T12:31:34+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "UK Trade Tariff: duty suspensions and autonomous tariff quotas",
-      "summary": "Temporary duty suspensions and autonomous tariff quotas (ATQs) for importing goods into the UK.",
-      "link": "https://www.gov.uk/guidance/duty-suspensions-and-tariff-quotas",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-09T11:00:05+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
     }
   ]
 }

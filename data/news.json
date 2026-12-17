@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:30:26.464226Z",
+  "generated_at": "2026-12-17T12:17:01.567014Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -19,61 +19,280 @@
   "count": 40,
   "items": [
     {
-      "title": "Home Energy Model: Energy Performance Certificates",
-      "summary": "We're seeking views on how the Home Energy Model (HEM) will be used to carry out Energy Performance Certificate (EPC) assessments, which will use new metrics to evaluate a dwelling’s energy performance.",
-      "link": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
+      "title": "Accredited official statistics: Energy Trends: UK total energy",
+      "summary": "Data on overall energy balances of energy supply and demand in the United Kingdom.",
+      "link": "https://www.gov.uk/government/statistics/total-energy-section-1-energy-trends",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T16:40:07+00:00",
+      "published": "2026-12-17T11:22:31+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Corporate report: Committee on Climate Change 2026 progress report: government response",
-      "summary": "Government response to the Climate Change Committee’s (CCC) 2026 assessment of the UK’s progress in reducing emissions.",
-      "link": "https://www.gov.uk/government/publications/committee-on-climate-change-2026-progress-report-government-response",
+      "title": "Accredited official statistics: Energy Trends and Prices statistical release: 17 December 2026",
+      "summary": "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+      "link": "https://www.gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T16:38:13+00:00",
+      "published": "2026-12-17T11:22:20+00:00",
+      "matched": [
+        "net zero"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Net zero",
+        "Trade"
+      ]
+    },
+    {
+      "title": "Notice: Trade remedies notices: countervailing duty on biodiesel products originating from the USA and Canada",
+      "summary": "Trade remedies notices published by the Secretary of State relating to the countervailing duty on biodiesel originating from the USA including biodiesel products consigned from Canada.",
+      "link": "https://www.gov.uk/government/publications/trade-remedies-notices-countervailing-duty-on-biodiesel-from-canada-and-usa",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-17T11:00:02+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Notice: Trade remedies notices: anti-dumping duty on biodiesel products originating from the USA and Canada",
+      "summary": "Trade remedies notices published by the Secretary of State for Business and Trade relating to the anti-dumping duty on biodiesel products from the USA, including biodiesel products consigned from Canada.",
+      "link": "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-biodiesel-from-canada-and-usa",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-17T11:00:02+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Transparency data: Women on boards: executive search firms signed up to the code of conduct",
+      "summary": "A list of executive search firms signed up to the voluntary code of conduct to address gender diversity on corporate boards.",
+      "link": "https://www.gov.uk/government/publications/women-on-boards-executive-search-firms-signed-up-to-the-code-of-conduct",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-17T10:43:19+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Guidance: Heat networks regulation: technical standards",
-      "summary": "We are introducing regulatory technical requirements and a Heat Network Technical Assurance Scheme (HNTAS) to help heat network operators demonstrate compliance.",
-      "link": "https://www.gov.uk/government/publications/heat-networks-regulation-technical-standards",
+      "title": "Trade with South Korea",
+      "summary": "How you import from and export to South Korea.",
+      "link": "https://www.gov.uk/guidance/summary-of-uk-south-korea-trade-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-17T10:18:47+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Canada",
+      "summary": "How you import from and export to Canada.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-canada-trade-continuity-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-17T10:17:49+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trading under sanctions with Russia",
+      "summary": "What import and export restrictions apply due to sanctions for UK persons, including UK businesses and UK natural persons, when trading with Russia.",
+      "link": "https://www.gov.uk/guidance/trading-under-sanctions-with-russia",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-17T10:16:49+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Domestic energy price indices",
+      "summary": "Quarterly and monthly consumer price indices of fuel components in current and real terms.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/monthly-domestic-energy-price-statistics",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T16:28:14+00:00",
+      "published": "2026-12-17T09:30:17+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Reforms to the Energy Performance of Buildings regime",
-      "summary": "Consultation on changes to Energy Performance Certificates (EPCs), Display Energy Certificates (DECs), and air conditioning inspection reports (ACIRs).",
-      "link": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+      "title": "Annual domestic energy bills",
+      "summary": "Annual estimates of gas and electricity bills, along with statistics on household expenditure on fuel.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T16:00:01+00:00",
+      "published": "2026-12-17T09:30:17+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Notice: Heat Network Technical Assurance Scheme (HNTAS): technical feedback process (closed)",
-      "summary": "The process to seek feedback on the contents of the draft HNTAS Code documents, the Heat Network Technical Standard (TS1) and the Metering and Monitoring Standard (MMS) has now closed.",
-      "link": "https://www.gov.uk/government/publications/heat-network-technical-assurance-scheme-hntas-technical-feedback-process",
+      "title": "Quarterly domestic energy switching statistics",
+      "summary": "Quarterly and annual estimates of the total number of switches by electricity and gas customers.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-switching-statistics",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T16:00:01+00:00",
+      "published": "2026-12-17T09:30:17+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Heat network technical standards",
-      "summary": "We're seeking views on introducing technical standards regulations to the heat network sector.",
-      "link": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
+      "title": "Prices of fuels purchased by major power producers",
+      "summary": "Quarterly and annual prices of fuels purchased by power generators.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-major-power-producers",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T16:00:01+00:00",
+      "published": "2026-12-17T09:30:17+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Industrial energy price indices",
+      "summary": "Quarterly and annual price indices for industrial fuels, in real and current terms, including and excluding the Climate Change Levy (CCL).",
+      "link": "https://www.gov.uk/government/statistical-data-sets/industrial-energy-price-indices",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:17+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Gas and electricity prices in the non-domestic sector",
+      "summary": "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/gas-and-electricity-prices-in-the-non-domestic-sector",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:17+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Quarterly domestic energy customer numbers",
+      "summary": "Quarterly estimates of the variation in gas and electricity customer numbers by payment type.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-price-statistics",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:17+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Comparisons of international road fuel prices",
+      "summary": "Comparisons of road fuel prices against other EU countries, using data from the European Commission Oil Bulletin.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/comparisons-of-international-road-fuel-prices",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:17+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Monthly and annual prices of road fuels and petroleum products",
+      "summary": "Monthly and annual prices of road fuels and fuels used for home heating, plus an index of crude oil prices.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:16+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Prices of fuels purchased by manufacturing industry",
+      "summary": "Quarterly and annual prices of fuels purchased by manufacturing industry, in original units and p/kWh, split into consumption sizebands.",
+      "link": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-manufacturing-industry",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:16+00:00",
+      "matched": [
+        "manufacturing"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "title": "Accredited official statistics: Quarterly Energy Prices: December 2026",
+      "summary": "Quarterly statistical publication on energy prices.",
+      "link": "https://www.gov.uk/government/statistics/quarterly-energy-prices-december-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:16+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Standards for official statistics published by DESNZ",
+      "summary": "Documents describing the standards we follow to produce official statistics.",
+      "link": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:14+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Research: Quarterly and annual load factors",
+      "summary": "This table contains quarterly and annual load factors for installations on the Feed in Tariff scheme.",
+      "link": "https://www.gov.uk/government/publications/quarterly-and-annual-load-factors",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:14+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Energy Trends: UK renewables",
+      "summary": "Data on the UK’s renewables sector, including capacity, electricity generation and liquid biofuels consumption.",
+      "link": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:09+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: List of special feature articles by subject published in Energy Trends",
+      "summary": "List of special feature articles by subject published in Energy Trends since 2017.",
+      "link": "https://www.gov.uk/government/publications/list-of-special-feature-articles-by-subject-published-in-energy-trends",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:06+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Guidance: Quarterly total energy data revisions",
+      "summary": "A zip file containing revisions to the quarterly total energy statistical data (excel format).",
+      "link": "https://www.gov.uk/government/publications/quarterly-total-energy-data-revisions",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:06+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Energy Trends: December 2026",
+      "summary": "‘Energy Trends’ is a quarterly bulletin containing statistics on all major aspects of energy in the UK.",
+      "link": "https://www.gov.uk/government/statistics/energy-trends-december-2026",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:05+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Research: Energy Trends: December 2026, special feature article - Diversity of supply for oil and oil products in OECD countries in 2025",
+      "summary": "Special feature article from the December 2026 edition of Energy trends statistical publication.",
+      "link": "https://www.gov.uk/government/publications/energy-trends-december-2026-special-feature-article-diversity-of-supply-for-oil-and-oil-products-in-oecd-countries-in-2025",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-17T09:30:05+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -171,26 +390,6 @@
       "ai_tags": []
     },
     {
-      "title": "Form: UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
-      "summary": "How to apply for compensation for the indirect costs of the UK Emissions Trading Scheme (UK ETS) and the Carbon Price Support (CPS) mechanism.",
-      "link": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T15:27:46+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Fuel Poverty in England 2027",
-      "summary": "Annual fuel poverty statistics including report, tables, trends and factsheet with new data for 2026.",
-      "link": "https://www.gov.uk/government/statistics/announcements/fuel-poverty-in-england-2027",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T15:04:58+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Transparency data: DBT: workforce management information November 2026",
       "summary": "Reports on departmental staff numbers and costs.",
       "link": "https://www.gov.uk/government/publications/dbt-workforce-management-information-november-2026",
@@ -201,75 +400,11 @@
       "ai_tags": []
     },
     {
-      "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
-      "summary": "Households across the country will receive a letter from the Chancellor with guidance on how to receive their Household Energy Payment.",
-      "link": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T14:43:09+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Energy prices: July to September 2026",
-      "summary": "Energy prices to domestic and industrial consumers for all the major fuels, with international comparisons, for the third calendar quarter of 2026.\n\nThis release will include a provisional estimate of 2026 calendar year domestic bills.",
-      "link": "https://www.gov.uk/government/statistics/announcements/energy-prices-july-to-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T14:00:50+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Solar PV deployment: November 2026",
-      "summary": "Monthly deployment of solar photovoltaic capacity in the United Kingdom.",
-      "link": "https://www.gov.uk/government/statistics/announcements/solar-pv-deployment-november-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T13:46:12+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Accredited official statistics: Energy trends: July to September 2026",
-      "summary": "Energy production, consumption and trade of total energy, coal, oil, gas, electricity and renewables during the third calendar quarter of 2026.",
-      "link": "https://www.gov.uk/government/statistics/announcements/energy-trends-july-to-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T13:45:31+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Accredited official statistics: Energy trends and prices: October - December 2026",
-      "summary": "Monthly production, trade, electricity generation and consumption of coal, electricity, gas, oil and total energy; retail price and EU comparative price data, and petrol & diesel price data.",
-      "link": "https://www.gov.uk/government/statistics/announcements/energy-trends-and-prices-october-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T13:43:31+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
       "title": "The UK’s National Quality Infrastructure",
       "summary": "Information on the core components of the UK’s NQI, its four main institutions, and its role in the UK economy.",
       "link": "https://www.gov.uk/guidance/the-uks-national-quality-infrastructure",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-12-16T13:35:06+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Correspondence: Oil and gas: OPRED communications, 2026",
-      "summary": "OPRED communications issued to stakeholders in 2026.",
-      "link": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T13:34:07+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
@@ -313,139 +448,6 @@
       "link": "https://www.gov.uk/government/publications/national-accreditation-logo-and-symbols-conditions-for-use",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
       "published": "2026-12-16T13:27:14+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Form: Horizon Shortfall Scheme Appeals (HSSA): registration form",
-      "summary": "Registration form postmasters’ representatives must complete to begin the Horizon Shortfall Scheme Appeals (HSSA) process.",
-      "link": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-registration-form",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T13:19:25+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Business Recovery Grant: irregular payments guidance for local authorities",
-      "summary": "Business Recovery Grants (BRGs) provide support to aid the recovery of SMEs in areas that meet the eligibility criteria for individual BRG schemes.",
-      "link": "https://www.gov.uk/government/publications/business-recovery-grant-irregular-payments-guidance-for-local-authorities",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T13:13:38+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Trade barriers: what you need to know",
-      "summary": "Find out what trade barriers are and how they may affect you when exporting goods or services.",
-      "link": "https://www.gov.uk/guidance/report-a-trade-barrier",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T13:00:48+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Make a freedom of information (FOI) request to BIST",
-      "summary": "How to make a freedom of information (FOI) request to the Department for Business, Innovation, Science and Trade (BIST).",
-      "link": "https://www.gov.uk/guidance/make-a-freedom-of-information-foi-request-to-bist",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T12:51:13+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Innovation",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Guidance: BIST Audit and Risk Assurance Committee: terms of reference",
-      "summary": "The committee provides independent advice to the Department for Business, Innovation, Science and Trade's (BIST) Departmental Board and Accounting Officer.",
-      "link": "https://www.gov.uk/government/publications/bist-audit-and-risk-assurance-committee-terms-of-reference",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T12:48:34+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Innovation",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Transparency data: Department for Business, Innovation, Science and Trade information asset register",
-      "summary": "This information asset register provides a summary of information assets held by the Department for Business, Innovation, Science and Trade (BIST) in the UK.",
-      "link": "https://www.gov.uk/government/publications/department-for-business-and-trade-information-asset-register",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T12:47:30+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Innovation",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Digitalisation coordination function",
-      "summary": "We're seeking views on the role and implementation of the digitalisation coordination function.",
-      "link": "https://www.gov.uk/government/consultations/digitalisation-coordination-function",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-16T09:02:38+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: Evaluation of the UK Emissions Trading Scheme: Phase 2",
-      "summary": "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors.",
-      "link": "https://www.gov.uk/government/publications/evaluation-of-the-uk-emissions-trading-scheme-phase-2",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T17:05:01+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: gender pay gap report and data, 2026",
-      "summary": "Data on the difference in employees’ average earnings from April 2025 to March 2026.",
-      "link": "https://www.gov.uk/government/publications/desnz-gender-pay-gap-report-and-data-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T17:02:18+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Official Statistics: Boiler Upgrade Scheme: November 2026",
-      "summary": "Data monitoring the uptake of low carbon technologies on the Boiler Upgrade Scheme (BUS), including the installation of air source heat pumps, ground source heat pumps and biomass boilers.",
-      "link": "https://www.gov.uk/government/statistics/announcements/boiler-upgrade-scheme-november-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:57:14+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Heat pumps"
-      ]
-    },
-    {
-      "title": "Transparency data: DESNZ: ministerial overseas travel and meetings, July to September 2026",
-      "summary": "Data on ministers’ overseas travel and meetings with external individuals and organisations.",
-      "link": "https://www.gov.uk/government/publications/desnz-ministerial-overseas-travel-and-meetings-july-to-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:00:11+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Transparency data: DESNZ: special advisers' gifts, hospitality and meetings, July to September 2026",
-      "summary": "Data on gifts and hospitality received by special advisers, and meetings they attended with senior media figures.",
-      "link": "https://www.gov.uk/government/publications/desnz-special-advisers-gifts-hospitality-and-meetings-july-to-september-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-15T16:00:11+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []

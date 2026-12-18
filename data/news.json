@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:47:39.011169Z",
+  "generated_at": "2026-12-18T11:55:38.764530Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -19,89 +19,31 @@
   "count": 40,
   "items": [
     {
-      "title": "Guidance: Core Regulatory Skills Framework",
-      "summary": "This framework supports UK regulatory organisations and officials to improve regulatory practice.",
-      "link": "https://www.gov.uk/government/publications/core-regulatory-skills-framework",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:24:23+00:00",
+      "title": "Guidance: Carbon Capture, Usage, and Storage decommissioning fund guidance",
+      "summary": "Guidance for Carbon Capture, Usage, and Storage (CCUS) Transport and Storage companies on establishing a Decommissioning Fund.",
+      "link": "https://www.gov.uk/government/publications/carbon-capture-usage-and-storage-decommissioning-fund-guidance",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-18T11:04:05+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Trade with Israel",
-      "summary": "How you import from and export to Israel.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-uk-israel-trade-and-partnership-agreement",
+      "title": "Guidance: Open general licence (global combat air programme)",
+      "summary": "Licence allowing use of the Global Combat Air Programme (GCAP), subject to certain conditions.",
+      "link": "https://www.gov.uk/government/publications/open-general-licence-global-combat-air-programme",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:23:48+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Trade with Norway",
-      "summary": "How you import from and export to Norway.",
-      "link": "https://www.gov.uk/guidance/trade-with-norway",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:21:48+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Trade with Mexico",
-      "summary": "How you import from and export to Mexico.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-uk-mexico-trade-continuity-agreement",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:20:20+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "How to apply for a trade sanctions licence",
-      "summary": "Find out which body is responsible for licensing your activity, and send your application to the correct team.",
-      "link": "https://www.gov.uk/guidance/how-to-apply-for-a-trade-sanctions-licence",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:19:34+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Guidance: Horizon Shortfall Scheme Appeals: proving your identity",
-      "summary": "Guidance on how to prove your identity and the relevant ID verification checks needed as part of the Horizon Shortfall Scheme Appeals process.",
-      "link": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-proving-your-identity",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:17:13+00:00",
+      "published": "2026-12-18T10:52:22+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "National regulation: enforcement services",
-      "summary": "How the Office for Product Safety and Standards contributes to the national regulatory landscape.",
-      "link": "https://www.gov.uk/guidance/national-regulation-enforcement-services",
+      "title": "Guidance: Open general export licence (exports in support of Turkish Aerospace Industries TF-X programme)",
+      "summary": "Licence allowing the export or transfer of goods, software or technology for the Turkish Aerospace Industries TF-X Programme.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-turkish-aerospace-industries-tf-x-programme",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:09:14+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "How suspected breaches of trade sanctions are assessed by the Office of Trade Sanctions Implementation (OTSI)",
-      "summary": "OTSI’s enforcement powers as set out in The Trade, Aircraft and Shipping Sanctions (Civil Enforcement) Regulations 2024.",
-      "link": "https://www.gov.uk/guidance/how-suspected-breaches-of-trade-sanctions-are-assessed-by-the-office-of-trade-sanctions-implementation-otsi",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:08:05+00:00",
+      "published": "2026-12-18T10:52:04+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
@@ -109,16 +51,272 @@
       ]
     },
     {
-      "title": "Importing ‘relevant’ nuclear materials into the UK: licensing requirements",
-      "summary": "What businesses need to do to import ‘relevant’ nuclear materials into the UK.",
-      "link": "https://www.gov.uk/guidance/importing-relevant-nuclear-materials-from-the-eu-licensing-requirements",
+      "title": "Accredited official statistics: Road fuel prices: 20 December 2027",
+      "summary": "Weekly prices of unleaded petrol and diesel.",
+      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-20-december-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-18T10:08:19+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Road fuel prices: 13 December 2027",
+      "summary": "Weekly prices of unleaded petrol and diesel.",
+      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-13-december-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-18T10:08:06+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Accredited official statistics: Road fuel prices: 6 December 2027",
+      "summary": "Weekly prices of unleaded petrol and diesel.",
+      "link": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-6-december-2027",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-18T10:07:57+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Transparency data: Horizon redress schemes: progress report for 2026",
+      "summary": "Observations on progress and data in the Group Litigation Order (GLO) Scheme, the Horizon Convictions Redress Scheme (HCRS) and the Horizon Shortfall Scheme Appeals (HSSA).",
+      "link": "https://www.gov.uk/government/publications/horizon-redress-schemes-progress-report-for-2026",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:00:46+00:00",
+      "published": "2026-12-18T10:07:17+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
+    },
+    {
+      "title": "Policy paper: DESNZ small and medium-sized enterprise (SME) action plan: 2025 to 2028",
+      "summary": "DESNZ is backing your business by making it easier for small businesses to access public sector supply chains, removing unnecessary burdens and costs.",
+      "link": "https://www.gov.uk/government/publications/desnz-small-and-medium-sized-enterprise-sme-action-plan-2025-to-2028",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-18T10:06:12+00:00",
+      "matched": [
+        "supply chain"
+      ],
+      "ai_summary": "",
+      "ai_tags": [
+        "Supply chains"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (certified companies)",
+      "summary": "Licence for the export of military goods to certified companies in the EU.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-certified-companies",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
-        "Nuclear"
+        "Trade"
       ]
+    },
+    {
+      "title": "Guidance: Open general export licence (export after repair/replacement under warranty: military goods)",
+      "summary": "Licence for the export of military goods which have been imported into the UK for repair or replacement under warranty.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-export-after-repair-replacement-under-warranty-military-goods",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence software and source code for military goods",
+      "summary": "Licence allowing the export of a wide range of software and source codes for military goods.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-software-and-source-code-for-military-goods",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence: exports under the US-UK defence trade co-operation treaty",
+      "summary": "Licence for the export or transfer of military goods or technology under the US-UK Defence Trade Co-operation Treaty from the UK to the US.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-export-under-the-us-uk-defence-trade-co-operation-treaty",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (military goods: collaborative project Typhoon)",
+      "summary": "Licence for the export of military goods for the production, development or maintenance of Typhoon aircraft.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-collaborative-project-typhoon",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (export for repair/replacement under warranty: dual-use items)",
+      "summary": "Licence allowing the export of dual-use items returned to the original country of import for repair or replacement under warranty.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-dual-use-items",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (oil and gas exploration: dual-use items)",
+      "summary": "Licence allowing the export of a range of dual-use items in support of contracts within the oil and gas industry.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-oil-and-gas-exploration-dual-use-items",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (export for repair/replacement under warranty: military goods)",
+      "summary": "Licence for the export of military goods which have been imported into the UK to be returned to the original country for repair or replacement.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-military-goods--7",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence military goods: for demonstration",
+      "summary": "Licence for the export of military goods for demonstration.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-for-demonstration--9",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (exports in support of Joint Strike Fighter: F-35 Lightning II)",
+      "summary": "Licence allowing the export or transfer of goods, software or technology for the Joint Strike Fighter (F-35 Lightning II) (JSF) programme.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-joint-strike-fighter-f-35-lightning-ii",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (military goods: A400M collaborative programme)",
+      "summary": "Licence allowing the export or transfer of goods, software or technology for the A400M collaborative programme.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-a400m-collaborative-programme",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:11+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (information security items)",
+      "summary": "Licence allowing the export of information security items.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-information-security-items",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:10+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (export of dual-use items to EU member states)",
+      "summary": "Licence for the export of of dual-use items to EU member states.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-export-of-dual-use-items-to-eu-member-states",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:10+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (PCBs and components for dual-use items)",
+      "summary": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for dual-use goods.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-dual-use-items",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:10+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence PCBs and components for military goods",
+      "summary": "Licence allowing the export or transfer of printed circuit boards (PCBs) and components for military goods.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-military-goods",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:10+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (military components)",
+      "summary": "Licence for the export of military components intended for use as parts of equipment previously supplied under licence.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-military-components",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:10+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Open general export licence (chemicals)",
+      "summary": "Licence allowing certain chemicals to be exported from the UK to permitted destinations.",
+      "link": "https://www.gov.uk/government/publications/open-general-export-licence-chemicals",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-18T10:00:10+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Smart Secure Electricity Systems (SSES) Programme: first phase energy smart appliances regulations",
+      "summary": "We're seeking feedback on the SSES Programme’s draft Phase 1 energy smart appliances regulations and impact assessment.",
+      "link": "https://www.gov.uk/government/consultations/smart-secure-electricity-systems-sses-programme-first-phase-energy-smart-appliances-regulations",
+      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "published": "2026-12-18T09:59:37+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": []
     },
     {
       "title": "Importing ‘relevant’ nuclear materials into the UK: licensing requirements",
@@ -130,18 +328,6 @@
       "ai_summary": "",
       "ai_tags": [
         "Nuclear"
-      ]
-    },
-    {
-      "title": "Notice: Trade remedies notices: anti-dumping duty on steel reinforcing bars and rods from China",
-      "summary": "Trade remedies notices published by the Secretary of State relating to the anti-dumping duty on steel reinforcing bars and rods from China.",
-      "link": "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T14:00:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
       ]
     },
     {
@@ -163,18 +349,6 @@
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
-    },
-    {
-      "title": "UK trade agreements in effect",
-      "summary": "Find out about trade agreements that can be used now.",
-      "link": "https://www.gov.uk/guidance/uk-trade-agreements-in-effect",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T13:42:52+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
     },
     {
       "title": "Oil and gas: EEMS database",
@@ -218,76 +392,6 @@
       "ai_summary": "",
       "ai_tags": [
         "Net zero",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Notice: Trade remedies notices: countervailing duty on biodiesel products originating from the USA and Canada",
-      "summary": "Trade remedies notices published by the Secretary of State relating to the countervailing duty on biodiesel originating from the USA including biodiesel products consigned from Canada.",
-      "link": "https://www.gov.uk/government/publications/trade-remedies-notices-countervailing-duty-on-biodiesel-from-canada-and-usa",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T11:00:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Notice: Trade remedies notices: anti-dumping duty on biodiesel products originating from the USA and Canada",
-      "summary": "Trade remedies notices published by the Secretary of State for Business and Trade relating to the anti-dumping duty on biodiesel products from the USA, including biodiesel products consigned from Canada.",
-      "link": "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-biodiesel-from-canada-and-usa",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T11:00:02+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Transparency data: Women on boards: executive search firms signed up to the code of conduct",
-      "summary": "A list of executive search firms signed up to the voluntary code of conduct to address gender diversity on corporate boards.",
-      "link": "https://www.gov.uk/government/publications/women-on-boards-executive-search-firms-signed-up-to-the-code-of-conduct",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T10:43:19+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Trade with South Korea",
-      "summary": "How you import from and export to South Korea.",
-      "link": "https://www.gov.uk/guidance/summary-of-uk-south-korea-trade-agreement",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T10:18:47+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Trade with Canada",
-      "summary": "How you import from and export to Canada.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-uk-canada-trade-continuity-agreement",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T10:17:49+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Trading under sanctions with Russia",
-      "summary": "What import and export restrictions apply due to sanctions for UK persons, including UK businesses and UK natural persons, when trading with Russia.",
-      "link": "https://www.gov.uk/guidance/trading-under-sanctions-with-russia",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-17T10:16:49+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
         "Trade"
       ]
     },
@@ -360,106 +464,6 @@
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
-    },
-    {
-      "title": "Comparisons of international road fuel prices",
-      "summary": "Comparisons of road fuel prices against other EU countries, using data from the European Commission Oil Bulletin.",
-      "link": "https://www.gov.uk/government/statistical-data-sets/comparisons-of-international-road-fuel-prices",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-17T09:30:17+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Monthly and annual prices of road fuels and petroleum products",
-      "summary": "Monthly and annual prices of road fuels and fuels used for home heating, plus an index of crude oil prices.",
-      "link": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-17T09:30:16+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Prices of fuels purchased by manufacturing industry",
-      "summary": "Quarterly and annual prices of fuels purchased by manufacturing industry, in original units and p/kWh, split into consumption sizebands.",
-      "link": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-manufacturing-industry",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-17T09:30:16+00:00",
-      "matched": [
-        "manufacturing"
-      ],
-      "ai_summary": "",
-      "ai_tags": [
-        "Manufacturing"
-      ]
-    },
-    {
-      "title": "Accredited official statistics: Quarterly Energy Prices: December 2026",
-      "summary": "Quarterly statistical publication on energy prices.",
-      "link": "https://www.gov.uk/government/statistics/quarterly-energy-prices-december-2026",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-17T09:30:16+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: Standards for official statistics published by DESNZ",
-      "summary": "Documents describing the standards we follow to produce official statistics.",
-      "link": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-17T09:30:14+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: Quarterly and annual load factors",
-      "summary": "This table contains quarterly and annual load factors for installations on the Feed in Tariff scheme.",
-      "link": "https://www.gov.uk/government/publications/quarterly-and-annual-load-factors",
-      "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
-      "published": "2026-12-17T09:30:14+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Research: Export client reported impact survey questionnaires",
-      "summary": "Questionnaires for the export client reported impact survey.",
-      "link": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-questionnaires",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T15:59:39+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Research: Export client reported impact survey technical reports",
-      "summary": "Technical reports for the export client reported impact survey.",
-      "link": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-technical-reports",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T15:59:36+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Research: Export client reported impact survey",
-      "summary": "Annual results from the export client reported impact survey.",
-      "link": "https://www.gov.uk/government/publications/export-client-reported-impact-survey",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-16T15:59:34+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
     }
   ]
 }

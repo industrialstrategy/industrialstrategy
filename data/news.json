@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:01:06.201503Z",
+  "generated_at": "2026-12-23T22:30:54.916219Z",
   "keywords": [
     "industrial strategy",
     "manufacturing",
@@ -19,11 +19,11 @@
   "count": 40,
   "items": [
     {
-      "title": "Trade with Serbia",
-      "summary": "How you import from and export to Serbia.",
-      "link": "https://www.gov.uk/guidance/trade-with-serbia",
+      "title": "Trade with Côte d’Ivoire",
+      "summary": "How you import from and export to Côte d’Ivoire (Ivory Coast).",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-cote-divoire-stepping-stone-economic-partnership-agreement",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T12:24:10+00:00",
+      "published": "2026-12-23T15:41:16+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
@@ -31,11 +31,11 @@
       ]
     },
     {
-      "title": "Trade with Chile",
-      "summary": "How you import from and export to Chile.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-uk-chile-association-agreement",
+      "title": "Statutory guidance: Trade, aircraft and shipping sanctions, civil enforcement: guidance",
+      "summary": "Guidance on the Trade, Aircraft and Shipping Sanctions (Civil Enforcement) Regulations 2024.",
+      "link": "https://www.gov.uk/government/publications/trade-aircraft-and-shipping-sanctions-civil-enforcement-guidance",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T12:22:27+00:00",
+      "published": "2026-12-23T15:39:40+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
@@ -43,11 +43,11 @@
       ]
     },
     {
-      "title": "Trade with the CARIFORUM States",
-      "summary": "How you import from and export to the CARIFORUM States.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-cariforum-uk-economic-partnership-agreement-epa",
+      "title": "Trade with Kosovo",
+      "summary": "How you import from and export to Kosovo.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-kosovopartnership-trade-and-cooperationagreement",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T12:21:18+00:00",
+      "published": "2026-12-23T15:37:37+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
@@ -55,21 +55,11 @@
       ]
     },
     {
-      "title": "Guidance: Capture Redress Scheme: required information and documentation",
-      "summary": "A breakdown of the information applicants and personal representatives must submit with their Capture Redress Scheme applications.",
-      "link": "https://www.gov.uk/government/publications/capture-redress-scheme-required-information-and-documentation",
+      "title": "Trade with Georgia",
+      "summary": "How you import from and export to Georgia.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-georgia-strategic-partnership-and-cooperation-agreement",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T12:18:49+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Trade with  Japan",
-      "summary": "How  you import from and export to Japan.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T12:09:47+00:00",
+      "published": "2026-12-23T15:36:27+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
@@ -77,11 +67,11 @@
       ]
     },
     {
-      "title": "Trade with Turkey",
-      "summary": "How you import from and export to Turkey.",
-      "link": "https://www.gov.uk/guidance/summary-of-the-uk-turkey-trade-agreement",
+      "title": "Summary of the UK-Albania Partnership, Trade and Cooperation Agreement",
+      "summary": "Information on the Partnership, Trade and Cooperation Agreement with Albania, replicating the effects of the EU-Albania Association Agreement.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-albania-partnership-trade-and-cooperation-agreement",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T12:08:03+00:00",
+      "published": "2026-12-23T15:35:03+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": [
@@ -89,87 +79,181 @@
       ]
     },
     {
-      "title": "Guidance: People with significant control: guidance on regime for legal entities",
-      "summary": "This guidance provides a detailed explanation of the people with significant control (PSC) requirements. Very complicated or large ownership or control structures may need independent advice.",
-      "link": "https://www.gov.uk/government/publications/people-with-significant-control-guidance-on-regime-for-legal-entities",
+      "title": "Trade with the Faroe Islands",
+      "summary": "How you import to and export from the Faroe Islands.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-faroe-islands-free-trade-agreement-fta",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:49:18+00:00",
+      "published": "2026-12-23T15:34:04+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Liechtenstein",
+      "summary": "How you import from and export to Liechtenstein",
+      "link": "https://www.gov.uk/guidance/trade-with-liechtenstein",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:33:25+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Moldova",
+      "summary": "How you import from and export to Moldova.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-moldova-strategic-partnership-trade-and-cooperation-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:32:39+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Guidance: Subsidy control regime: roles and responsibilities",
+      "summary": "The roles of the subsidy control teams in the UK, its devolved governments and the Subsidy Advice Unit under the Subsidy Control Act 2022.",
+      "link": "https://www.gov.uk/government/publications/subsidy-control-regime-roles-and-responsibilities",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:30:30+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Official Statistics: Business population estimates 2025",
-      "summary": "Annual business population estimates for the UK and regions in 2025.",
-      "link": "https://www.gov.uk/government/statistics/business-population-estimates-2025",
+      "title": "Trade with North Macedonia",
+      "summary": "How you import from and export to North Macedonia.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-north-macedonia-partnership-trade-and-cooperation-agreement",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:44:27+00:00",
+      "published": "2026-12-23T15:21:41+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Lebanon",
+      "summary": "How you import from and export to Lebanon.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-lebanon-association-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:20:51+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with the Andean countries",
+      "summary": "How you import from and export to the Andean countries.",
+      "link": "https://www.gov.uk/guidance/summary-of-uk-andean-countries-trade-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:19:28+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Singapore",
+      "summary": "How you import from and export to Singapore.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-singapore-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:18:13+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Accredited official statistics: Building materials and components statistics: March 2025",
+      "summary": "Statistics and analysis on the construction sector for March 2025.",
+      "link": "https://www.gov.uk/government/statistics/building-materials-and-components-statistics-march-2025",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:16:57+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
     },
     {
-      "title": "Guidance: Register of people with significant control",
-      "summary": "This guidance is for individuals who may be people with significant control (PSC). It explains the PSC requirements and how to comply with them.",
-      "link": "https://www.gov.uk/government/publications/register-of-people-with-significant-control",
+      "title": "Trade with Central America",
+      "summary": "How you import from and export to the Central American countries.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-central-america-association-agreement",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:41:09+00:00",
+      "published": "2026-12-23T15:13:37+00:00",
       "matched": [],
       "ai_summary": "",
-      "ai_tags": []
+      "ai_tags": [
+        "Trade"
+      ]
     },
     {
-      "title": "Guidance: Capture Redress Scheme: independent panel assessment framework",
-      "summary": "The independent panel assessment framework ensures fair and consistent assessment of claims from postmasters affected by Capture-related shortfalls between 1992 and 2000.",
-      "link": "https://www.gov.uk/government/publications/capture-redress-scheme-independent-panel-assessment-framework",
+      "title": "Trade with Ghana",
+      "summary": "How you import from and export to Ghana.",
+      "link": "https://www.gov.uk/guidance/trade-with-ghana",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:39:39+00:00",
+      "published": "2026-12-23T15:12:58+00:00",
       "matched": [],
       "ai_summary": "",
-      "ai_tags": []
+      "ai_tags": [
+        "Trade"
+      ]
     },
     {
-      "title": "Guidance: Capture Redress Scheme: independent panel chair framework",
-      "summary": "This framework sets out how the chair will oversee the governance and consistency of the Capture Redress Scheme independent panel.",
-      "link": "https://www.gov.uk/government/publications/capture-redress-scheme-independent-panel-chair-framework",
+      "title": "Appealing a civil monetary penalty for a breach of trade sanctions",
+      "summary": "How to request a review and how to appeal to the Upper Tribunal.",
+      "link": "https://www.gov.uk/guidance/appealing-a-civil-monetary-penalty-for-a-breach-of-trade-sanctions",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:39:36+00:00",
+      "published": "2026-12-23T15:12:11+00:00",
       "matched": [],
       "ai_summary": "",
-      "ai_tags": []
+      "ai_tags": [
+        "Trade"
+      ]
     },
     {
-      "title": "Notice: Interministerial Group for Business and Industry: communiqués",
-      "summary": "Notes of the meetings held by the Interministerial Group for Business and Industry.",
-      "link": "https://www.gov.uk/government/publications/interministerial-group-for-business-and-industry-communiques",
+      "title": "Exporting to Iran through the Procurement Channel",
+      "summary": "Guidance for UK exporters on the process of exporting nuclear and dual-use goods and services covered by the Procurement Channel.",
+      "link": "https://www.gov.uk/guidance/exporting-to-iran-through-the-procurement-channel",
       "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:32:44+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: People with significant control: summary guidance",
-      "summary": "This guidance gives an overview of people with significant control (PSC) requirements for companies. If you have a simple ownership and control structure, further guidance may not be needed.",
-      "link": "https://www.gov.uk/government/publications/people-with-significant-control-summary-guidance",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:27:16+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Notice: Trade remedies notice: definitive anti-dumping duty on certain engine oils and hydraulic fluids originating from Lithuania and the United Arab Emirates",
-      "summary": "Trade remedies notices published by the Secretary of State for Business, Innovation, Science and Trade (BIST) relating to the anti-dumping measure on certain engine oils and hydraulic fluids from Lithuania and the United Arab Emirates.",
-      "link": "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-23T11:00:00+00:00",
+      "published": "2026-12-23T15:10:35+00:00",
       "matched": [
         "IRA"
       ],
       "ai_summary": "",
       "ai_tags": [
-        "Innovation",
+        "Nuclear",
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trading with Kenya",
+      "summary": "How you import from and export to Kenya.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-kenya-economic-partnership-agreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:09:18+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
+        "Trade"
+      ]
+    },
+    {
+      "title": "Trade with Jordan",
+      "summary": "How you import from and export to Jordan.",
+      "link": "https://www.gov.uk/guidance/summary-of-the-uk-jordanassociationagreement",
+      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "published": "2026-12-23T15:07:58+00:00",
+      "matched": [],
+      "ai_summary": "",
+      "ai_tags": [
         "Trade"
       ]
     },
@@ -224,29 +308,6 @@
       "ai_tags": []
     },
     {
-      "title": "Guidance: Capture Redress Scheme: legal costs framework",
-      "summary": "This guidance sets out the legal costs the Department for Business, Innovation, Science and Trade (BIST) will cover for Capture Redress Scheme applicants.",
-      "link": "https://www.gov.uk/government/publications/capture-redress-scheme-legal-costs-framework",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-22T15:57:21+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Innovation",
-        "Trade"
-      ]
-    },
-    {
-      "title": "Statutory guidance: UK subsidy control regime: statutory guidance",
-      "summary": "Guidance for public authorities on their legal obligations when awarding subsidies.",
-      "link": "https://www.gov.uk/government/publications/uk-subsidy-control-statutory-guidance",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-22T15:15:26+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
       "title": "Corporate report: UK nuclear safeguards support programme: report on activities and progress 2024 to 2026",
       "summary": "Activities and progress in the UK contribution to the maintenance of the international nuclear safeguards regime.",
       "link": "https://www.gov.uk/government/publications/uk-nuclear-safeguards-support-programme-report-on-activities-and-progress-2024-to-2026",
@@ -256,18 +317,6 @@
       "ai_summary": "",
       "ai_tags": [
         "Nuclear"
-      ]
-    },
-    {
-      "title": "Transparency data: UK-Vietnam FTA committees on Trade in Goods and Customs – meeting report, 6 November 2025",
-      "summary": "A report of the fourth Committee on Trade in Goods and fourth Committee on Customs under the UK-Vietnam Free Trade Agreement (UKVFTA).",
-      "link": "https://www.gov.uk/government/publications/uk-vietnam-fta-committees-on-trade-in-goods-and-customs-meeting-report-6-november-2025",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-22T14:58:53+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
       ]
     },
     {
@@ -340,38 +389,6 @@
       "link": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
       "source": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
       "published": "2026-12-22T09:30:05+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Decision: UK-Turkey committee decisions",
-      "summary": "Decision documents from the UK-Turkey Trade Agreement Joint Committee.",
-      "link": "https://www.gov.uk/government/publications/uk-turkey-committee-decisions",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-21T16:51:43+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": [
-        "Trade"
-      ]
-    },
-    {
-      "title": "Guidance: Horizon Shortfall Scheme (HSS): fixed sum offer permission to appeal process",
-      "summary": "Guidance for HSS claimants considering making an application to the fixed sum offer (FSO) permission to appeal process.",
-      "link": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-hss-fixed-sum-offer-permission-to-appeal-process",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-21T15:37:39+00:00",
-      "matched": [],
-      "ai_summary": "",
-      "ai_tags": []
-    },
-    {
-      "title": "Guidance: HSS fixed sum offer permission to appeal process: tariff of reasonable legal costs",
-      "summary": "This guidance sets out the legal costs we will cover for the Horizon Shortfall Scheme (HSS) fixed sum offer permission to appeal process.",
-      "link": "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs",
-      "source": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
-      "published": "2026-12-21T15:36:37+00:00",
       "matched": [],
       "ai_summary": "",
       "ai_tags": []
